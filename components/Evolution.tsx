@@ -38,7 +38,7 @@ export default function Evolution() {
             {/* Micro-badge */}
             <div className="hidden lg:flex items-center gap-3 text-xs font-mono text-primary bg-primary/5 border border-primary/10 rounded-xl p-4">
               <Briefcase size={16} />
-              <span>4+ years building design-driven software engines.</span>
+              <span>2.5+ years building design-driven software engines.</span>
             </div>
           </motion.div>
 
